@@ -2,7 +2,7 @@
 window.MCU_CONFIG = {
   "title": "Marvel Cinematic Universe & Beyond",
   "subtitle": "Every Marvel film and series — the MCU, legacy Marvel TV, and the non-MCU film universes.",
-  "updated": "2026-11",
+  "updated": "2026-12",
   "ignore": [
     "movie:1275606",
     "movie:1010821",
@@ -186,7 +186,7 @@ window.MCU_DATA = [
     "tmdb_id": 10195,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/cDJ61O1STtbWNBwefuqVrRe3d7l.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
     "overview": "Against his father Odin's will, The Mighty Thor - a powerful but arrogant warrior god - recklessly reignites an ancient war. Thor is cast down to Earth and forced to live among humans as punishment. Once here, Thor learns what it takes to be a true hero when the most dangerous villain of his world sends the darkest forces of Asgard to invade Earth.",
     "imdb": "https://www.imdb.com/title/tt0800369/",
     "rating": 6.8,
@@ -274,7 +274,7 @@ window.MCU_DATA = [
     "tmdb_id": 24428,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/gHLs7Fy3DzLmLsD4lmfqL55KGcl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
     "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
     "imdb": "https://www.imdb.com/title/tt0848228/",
     "rating": 8.1,
@@ -316,8 +316,8 @@ window.MCU_DATA = [
     "tmdb_id": 68721,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/4TSqtluelcWByj8YZdqwzQVjI0O.jpg",
-    "overview": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+    "overview": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona—so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
     "imdb": "https://www.imdb.com/title/tt1300854/",
     "rating": 6.9,
     "runtime": 130,
@@ -402,7 +402,7 @@ window.MCU_DATA = [
     "tmdb_id": 100402,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/jJvrPQAHFKmz4pVano4UtWTsRgA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
     "overview": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy—the Winter Soldier.",
     "imdb": "https://www.imdb.com/title/tt1843866/",
     "rating": 7.7,
@@ -703,7 +703,7 @@ window.MCU_DATA = [
     "tmdb_id": 315635,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/lAsr1ytUq0ATWdCbcjf59pupPFy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
     "overview": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges.",
     "imdb": "https://www.imdb.com/title/tt2250912/",
     "rating": 7.3,
@@ -1007,7 +1007,7 @@ window.MCU_DATA = [
     "tmdb_id": 429617,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/wqBW5ltBJu0gs26yCc8shQQV82d.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
     "overview": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
     "imdb": "https://www.imdb.com/title/tt6320628/",
     "rating": 7.4,
@@ -1059,8 +1059,8 @@ window.MCU_DATA = [
     ],
     "tmdb_id": 85271,
     "tmdb_type": "tv",
-    "poster": "https://image.tmdb.org/t/p/w185/ijWWwINc8h71NQ8j1LTJMFSj5wr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fSCb3lzRbHknuKD7apdH4RYJLkc.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cq62fLH3vwOmiaLKMqkDI86tPtH.jpg",
     "overview": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
     "imdb": "https://www.imdb.com/title/tt9140560/",
     "rating": 8.2,
@@ -1389,7 +1389,8 @@ window.MCU_DATA = [
     "watch": {
       "link": "https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=EG",
       "flatrate": [
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "rent": [
         "Apple TV Store"
@@ -1398,7 +1399,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "moon-knight",
@@ -1569,7 +1570,7 @@ window.MCU_DATA = [
         "air": "2022-08-10"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/lYwFSsP4KsoRhOLhJvBFp3GEGEm.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/3QfQYECgu6DX5UUWCBvv1Fl0BAJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/AcqVeohiVgGEFTKwjvL57YHsnGU.jpg",
     "overview": "There's no guarding the galaxy from this mischievous toddler! Get ready as Baby Groot takes center stage in his very own collection of shorts, exploring his glory days growing up and getting into trouble among the stars.",
     "imdb": "https://www.imdb.com/title/tt13623148/",
@@ -1608,7 +1609,7 @@ window.MCU_DATA = [
         "air": "2023-09-06"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/lYwFSsP4KsoRhOLhJvBFp3GEGEm.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/3QfQYECgu6DX5UUWCBvv1Fl0BAJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/AcqVeohiVgGEFTKwjvL57YHsnGU.jpg",
     "overview": "There's no guarding the galaxy from this mischievous toddler! Get ready as Baby Groot takes center stage in his very own collection of shorts, exploring his glory days growing up and getting into trouble among the stars.",
     "imdb": "https://www.imdb.com/title/tt13623148/",
@@ -1649,7 +1650,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/eljErfkQUcFUgQkI4I1soZcH8MW.jpg",
     "overview": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered hulk.",
     "imdb": "https://www.imdb.com/title/tt10857160/",
-    "rating": 6.1,
+    "rating": 6,
     "runtime": null,
     "genres": [
       "Comedy",
@@ -2318,7 +2319,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/ce3prrjh9ZehEl5JinNqr4jIeaB.jpg",
     "overview": "After meeting with newly elected U.S. President Thaddeus Ross, Sam finds himself in the middle of an international incident. He must discover the reason behind a nefarious global plot before the true mastermind has the entire world seeing red.",
     "imdb": "https://www.imdb.com/title/tt14513804/",
-    "rating": 6,
+    "rating": 5.9,
     "runtime": 119,
     "genres": [
       "Action",
@@ -2368,7 +2369,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
     "overview": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
     "imdb": "https://www.imdb.com/title/tt18923754/",
-    "rating": 8.2,
+    "rating": 8.1,
     "runtime": null,
     "genres": [
       "Drama",
@@ -2653,7 +2654,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
     "overview": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course.",
     "imdb": "https://www.imdb.com/title/tt18923754/",
-    "rating": 8.2,
+    "rating": 8.1,
     "runtime": null,
     "genres": [
       "Drama",
@@ -2684,10 +2685,10 @@ window.MCU_DATA = [
     "tmdb_id": 969681,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
     "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "imdb": "https://www.imdb.com/title/tt22084616/",
-    "rating": 8.5,
+    "rating": 8.4,
     "runtime": 145,
     "genres": [
       "Science Fiction",
@@ -2704,7 +2705,9 @@ window.MCU_DATA = [
     "watch": {
       "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=EG",
       "flatrate": [],
-      "rent": [],
+      "rent": [
+        "Apple TV Store"
+      ],
       "buy": [
         "Apple TV Store"
       ]
@@ -2766,10 +2769,10 @@ window.MCU_DATA = [
       }
     ],
     "poster": "https://image.tmdb.org/t/p/w185/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/31o1Ufd7bStD5dGEcpzapOjwaqx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "imdb": "https://www.imdb.com/title/tt23112594/",
-    "rating": 8.6,
+    "rating": 8.2,
     "runtime": null,
     "genres": [
       "Sci-Fi & Fantasy",
@@ -2799,12 +2802,12 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 1003596,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/9jlZ59UALLLOE279HMT19rP9XQs.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null,
-    "runtime": 165,
+    "runtime": 151,
     "genres": [
       "Science Fiction",
       "Action",
@@ -2816,7 +2819,7 @@ window.MCU_DATA = [
       "Chris Hemsworth",
       "Pedro Pascal"
     ],
-    "trailer": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+    "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
     "watch": null,
     "newlyAvailable": false
   },
@@ -2911,7 +2914,7 @@ window.MCU_DATA = [
     "tmdb_id": 1403,
     "tmdb_type": "tv",
     "release": "2013-09-24",
-    "poster": "https://image.tmdb.org/t/p/w185/gHUCCMy1vvj58tzE3dZqeC9SXus.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/cXiETfFK1BTLest5fhTLfDLRdL6.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iWopHyAvuIDjGX10Yc3nn6UEebW.jpg",
     "overview": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary.",
     "imdb": "https://www.imdb.com/title/tt2364582/",
@@ -3286,7 +3289,7 @@ window.MCU_DATA = [
     "tmdb_type": "tv",
     "release": "2017-11-17",
     "poster": "https://image.tmdb.org/t/p/w185/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/9czVEnJemvP6gcJlMEjUeuISL1c.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/jBGjbSDRxOEudW9rmQbWDzJUKq9.jpg",
     "overview": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
     "imdb": "https://www.imdb.com/title/tt5675620/",
     "rating": 8.2,
@@ -3342,7 +3345,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/pHURd96EW167jUd2Jf8XpgTiLJV.jpg",
     "overview": "Every teenager thinks their parents are evil. What if you found out they actually were? Six diverse teenagers who can barely stand each other must unite against a common foe – their parents.",
     "imdb": "https://www.imdb.com/title/tt1236246/",
-    "rating": 7.3,
+    "rating": 7.2,
     "runtime": 50,
     "genres": [
       "Action & Adventure",
@@ -3461,7 +3464,7 @@ window.MCU_DATA = [
     "tmdb_type": "movie",
     "release": "2002-05-01",
     "poster": "https://image.tmdb.org/t/p/w185/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/zQ8AxTPiCiS5nnwXpwTBPBHSaa5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
     "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
     "imdb": "https://www.imdb.com/title/tt0145487/",
     "rating": 7.4,
@@ -3596,7 +3599,7 @@ window.MCU_DATA = [
     "tmdb_id": 1930,
     "tmdb_type": "movie",
     "release": "2012-06-23",
-    "poster": "https://image.tmdb.org/t/p/w185/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
     "overview": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
     "imdb": "https://www.imdb.com/title/tt0948470/",
@@ -4357,7 +4360,7 @@ window.MCU_DATA = [
     "tmdb_type": "movie",
     "release": "2016-02-09",
     "poster": "https://image.tmdb.org/t/p/w185/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/rFj9IKlL75B2pXhZA60jkNWvxeW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
     "overview": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
     "imdb": "https://www.imdb.com/title/tt1431045/",
     "rating": 7.6,
@@ -4707,7 +4710,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/3KQe8Vzma7ZAYE25mJjgIG4Gj5e.jpg",
     "overview": "A scientific experiment unknowingly brings extraterrestrial life forms to the Earth through a laser beam. First is the cigar-smoking drake, Howard, from the duck's planet. A few kids try to keep him from the greedy scientists and help him back to his planet, but then a much less friendly being arrives through the beam...",
     "imdb": "https://www.imdb.com/title/tt0091225/",
-    "rating": 5.5,
+    "rating": 5.4,
     "runtime": 110,
     "genres": [
       "Comedy",
@@ -4815,9 +4818,9 @@ window.MCU_DATA = [
     ],
     "cast": [
       "Wesley Snipes",
+      "N'Bushe Wright",
       "Stephen Dorff",
-      "Kris Kristofferson",
-      "N'Bushe Wright"
+      "Kris Kristofferson"
     ],
     "trailer": "https://www.youtube.com/watch?v=O2Y3FFFIvRI",
     "watch": {
@@ -4856,8 +4859,8 @@ window.MCU_DATA = [
     "cast": [
       "Wesley Snipes",
       "Kris Kristofferson",
-      "Ron Perlman",
-      "Leonor Varela"
+      "Norman Reedus",
+      "Ron Perlman"
     ],
     "trailer": "https://www.youtube.com/watch?v=fcCQ7xk8zzM",
     "watch": {
@@ -5288,6 +5291,61 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "spider-man-brand-new-brand-new-day-2026",
+    "title": "Spider-Man: \"Brand New\" Brand New Day",
+    "year": 2026,
+    "release": "2026-12-03",
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 1856900,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": "https://image.tmdb.org/t/p/w185/yhjJA54mm1NEwCFnjYzM3sYesyZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kCLDT86fsa4oicWyx7qd7ARuJXh.jpg",
+    "overview": "After being forgotten by the world, Peter Parker begins a new chapter of his life as Spider-Man, fighting crime on his own while struggling with loneliness and the fact that his former friends no longer remember him. As a mysterious new threat emerges, Peter faces a dangerous transformation that could change his life forever.",
+    "imdb": null,
+    "rating": null,
+    "runtime": 125,
+    "genres": [],
+    "cast": [],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
+    "id": "visionquest-official-podcast-2026",
+    "title": "VisionQuest Official Podcast",
+    "year": 2026,
+    "release": "2026-11-10",
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 1823245,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": "https://image.tmdb.org/t/p/w185/v8mc54LIdru1n2Apv5bOXKBxjqB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2bdM797Y0vcagXBI2CG7aBMoIOW.jpg",
+    "overview": "Iman Vellani and Frank Alvarez sit down with the cast and showrunner of VisionQuest. Together, they break down the biggest scenes throughout the series, unpack what these events mean for Vision, Ultron, and Tommy, and share behind-the-scenes stories from the set and the writers' room.",
+    "imdb": null,
+    "rating": 1,
+    "runtime": 63,
+    "genres": [],
+    "cast": [
+      "Iman Vellani",
+      "Frank Alvarez",
+      "Paul Bettany",
+      "James Spader"
+    ],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "spidey-and-the-avengers-halloween-team-up-2026",
     "title": "Spidey and the Avengers: Halloween Team-Up!",
     "year": 2026,
@@ -5372,7 +5430,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/ef53usvUPf5VNWXpdCdSj3Bqw3Q.jpg",
     "overview": "Join Kathryn Hahn, Aubrey Plaza, Joe Locke, and more as they invite viewers behind-the-scenes of Agatha All Along.",
     "imdb": "https://www.imdb.com/title/tt34601931/",
-    "rating": 7.7,
+    "rating": 7.5,
     "runtime": 61,
     "genres": [
       "Documentary"
@@ -5632,7 +5690,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7SgsIAwZRx2CW5uAgIQDwrw3KpA.jpg",
     "overview": "Join visionary director James Gunn and superstars such as Chris Pratt and Zoe Saldaña as they recount how “Guardians of the Galaxy Vol. 3” was conceived, shaped, and delivered to the world. And stand alongside the cast and crew in the emotional final moments of the shoot as they bid farewell to each other, and close this chapter in the saga of Peter Quill and his loveable band of misfit-warriors.",
     "imdb": "https://www.imdb.com/title/tt28663201/",
-    "rating": 6.5,
+    "rating": 6.7,
     "runtime": 58,
     "genres": [
       "Documentary"
@@ -5664,7 +5722,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/4vWjc8cYbPf7I80c1iNXlYcVwBk.jpg",
     "overview": "Join cast and crew as they delve deep into the creation of \"Ant-Man and The Wasp: Quantumania.\" Combining immersive behind-the-scenes footage with candid interviews, Assembled reveals how an incredible new world was brought to the screen.",
     "imdb": "https://www.imdb.com/title/tt27798047/",
-    "rating": 6.2,
+    "rating": 6.3,
     "runtime": 50,
     "genres": [
       "Documentary"
@@ -5728,7 +5786,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/jpZNOChdKmOzf4bqkpKjOKEeT1Q.jpg",
     "overview": "Follow the production of “Black Panther: Wakanda Forever” as the cast and crew take on the incredible challenge of remembering T’Challa with a chapter befitting the late king. Through intimate behind-the-scenes footage and interviews, watch Shuri take on the mantel of Wakanda’s hero and face a new foe from the ocean’s depths in Namor.",
     "imdb": "https://www.imdb.com/title/tt26315895/",
-    "rating": 6.3,
+    "rating": 6.4,
     "runtime": 58,
     "genres": [
       "Documentary"
@@ -5760,7 +5818,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/rhuqRlqEZhTqKdiRCFrJlncZ7vN.jpg",
     "overview": "Acclaimed composer Michael Giacchino made his directorial debut with Marvel Studios' Special Presentation \"Werewolf by Night.\" This behind-the-scenes special explores Giacchino's vision, style and approach to bringing the chilling story to life, as well as offering an insider's look at the between-the-scenes making of \"Werewolf by Night.\"",
     "imdb": "https://www.imdb.com/title/tt23326936/",
-    "rating": 6.5,
+    "rating": 6.6,
     "runtime": 54,
     "genres": [
       "Documentary"
@@ -5824,7 +5882,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/3UBlm2N094EFPWuBn3v2EGtHr95.jpg",
     "overview": "Settle in with the likes of Taika Waititi, Chris Hemsworth, Natalie Portman, Christian Bale, and Tessa Thompson, and as they divulge the secrets behind the creation of Thor: Love and Thunder. Through in-depth interviews with cast and crew, along with raw, unseen footage from the set and beyond, this documentary special pulls back the curtain on the God of Thunder’s fourth feature film.",
     "imdb": "https://www.imdb.com/title/tt21862424/",
-    "rating": 6.9,
+    "rating": 7,
     "runtime": 55,
     "genres": [
       "Documentary"
@@ -5955,7 +6013,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/2YKuCnkqOPvHV1mrxwU3RzX0QY0.jpg",
     "overview": "Join visionary director Sam Raimi and the cast of the film as they recount their experiences bringing Marvel’s darkest story to life.  From world-building to universe-building, hear first hand accounts from the cast and crew on what it took to design, create and make each universe unique and believable.",
     "imdb": "https://www.imdb.com/title/tt21098288/",
-    "rating": 7,
+    "rating": 7.1,
     "runtime": 59,
     "genres": [
       "Documentary"
@@ -5987,7 +6045,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/709oX5ro1SON6OkaVnA8MOx1WSK.jpg",
     "overview": "A documentary short that gives you an exclusive look behind the groundbreaking original series, \"Ms. Marvel\", from its comic book origins to its development and production as Marvel Studios’ next hit series on Disney+. It features interviews with its award winning filmmaking team and the show’s captivating star, newcomer Iman Vellani.",
     "imdb": "https://www.imdb.com/title/tt20782916/",
-    "rating": 7.1,
+    "rating": 7,
     "runtime": 5,
     "genres": [
       "Documentary"
@@ -6115,7 +6173,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/rLnv5QXUE3ITZTfrobsfXuAUtG.jpg",
     "overview": "Explore the Disney+ series of the MCU—past, present and future!",
     "imdb": "https://www.imdb.com/title/tt16045628/",
-    "rating": 6.9,
+    "rating": 7,
     "runtime": 14,
     "genres": [
       "Documentary"
@@ -6377,7 +6435,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/bqlB2qn10NgjMFloZrOdQBEqjga.jpg",
     "overview": "A documentary filmmaker interviews the now-famous Trevor Slattery from behind bars.",
     "imdb": "https://www.imdb.com/title/tt3438640/",
-    "rating": 6.8,
+    "rating": 6.7,
     "runtime": 14,
     "genres": [
       "Action",
@@ -6699,74 +6757,6 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
-    "id": "ultimate-avengers-2-2006",
-    "title": "Ultimate Avengers 2",
-    "year": 2006,
-    "release": "2006-08-08",
-    "type": "movie",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 14611,
-    "tmdb_type": "movie",
-    "discovered": true,
-    "seasons": null,
-    "poster": "https://image.tmdb.org/t/p/w185/sMFyYZR9krqcQC99G6jnb10Zv4P.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/hoJpIYgFPc75NhaSWPNUeMFPMy1.jpg",
-    "overview": "Mysterious Wakanda lies in the darkest heart of Africa, unknown to most of the world. An isolated land hidden behind closed borders, fiercely protected by its young king: Black Panther. But when brutal alien invaders attack, the threat leaves Black Panther with no option but to go against the sacred decrees of his people and ask for help from outsiders.",
-    "imdb": "https://www.imdb.com/title/tt0803093/",
-    "rating": 6.8,
-    "runtime": 73,
-    "genres": [
-      "Adventure",
-      "Animation",
-      "Action"
-    ],
-    "cast": [
-      "Justin Gross",
-      "Jeffrey D. Sams",
-      "Grey DeLisle",
-      "Nolan North"
-    ],
-    "trailer": "https://www.youtube.com/watch?v=gl4jsZcYt9k",
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
-    "id": "the-origin-of-the-silver-surfer-1999",
-    "title": "The Origin of the Silver Surfer",
-    "year": 1999,
-    "release": "1999-05-13",
-    "type": "movie",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 1730724,
-    "tmdb_type": "movie",
-    "discovered": true,
-    "seasons": null,
-    "poster": "https://image.tmdb.org/t/p/w185/bVedL8HcSEhH6UUf3pWDImU0YUH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/8Jfp6QXQhK3r5f2uMWMCKhDVdba.jpg",
-    "overview": "The animated feature debut of the Silver Surfer! Norrin Radd catches the wave of his life when an interplanetary being named Galactus begins draining the energy from Zenn-La, his paradise-like home planet. In order to save Zenn-La, Radd volunteers to search for other planets that can provide Galactus with the energy he needs to survive. In retur, Galactus rewards him with the powers of the Silver Surfer, but he also erases his memory and code of ethics.",
-    "imdb": null,
-    "rating": null,
-    "runtime": 55,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Animation"
-    ],
-    "cast": [
-      "Paul Essiembre",
-      "James Blendick",
-      "Colin Fox",
-      "Gary Krawford"
-    ],
-    "trailer": "https://www.youtube.com/watch?v=6fFY6Sz9VHE",
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
     "id": "countdown-to-avengers-doomsday-official-podcast-2026",
     "title": "Countdown to Avengers: Doomsday Official Podcast",
     "year": 2026,
@@ -6920,7 +6910,7 @@ window.MCU_DATA = [
       "rent": [],
       "buy": []
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "meet-iron-man-and-his-awesome-friends-2025",
@@ -6987,7 +6977,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kiEVP28wnShAA3Gu6SkCSkOpnFt.jpg",
     "overview": "A documentary series focusing on the music from Marvel Studios’ Black Panther: Wakanda Forever. The show centers on the songs and score from the movie and features interview with director Ryan Coogler, composer Ludwig Göransson, among others.",
     "imdb": "https://www.imdb.com/title/tt26345409/",
-    "rating": 4.8,
+    "rating": 5.1,
     "runtime": null,
     "genres": [
       "Documentary"
@@ -7037,7 +7027,7 @@ window.MCU_DATA = [
       {
         "n": 5,
         "name": "Rescue-Webs",
-        "eps": 10,
+        "eps": 20,
         "air": "2026-07-13"
       }
     ],
@@ -7058,7 +7048,14 @@ window.MCU_DATA = [
       "Carter Young"
     ],
     "trailer": "https://www.youtube.com/watch?v=mzuAyY8WzWA",
-    "watch": null,
+    "watch": {
+      "link": "https://www.themoviedb.org/tv/127635-spidey-and-his-amazing-friends/watch?locale=EG",
+      "flatrate": [
+        "TOD"
+      ],
+      "rent": [],
+      "buy": []
+    },
     "newlyAvailable": false
   },
   {
@@ -7177,6 +7174,43 @@ window.MCU_DATA = [
     "cast": [
       "Leslie Bibb",
       "Al Madrigal"
+    ],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
+    "id": "are-u-super-cereal-2014",
+    "title": "are u super cereal",
+    "year": 2014,
+    "release": "2014-09-26",
+    "type": "series",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 343137,
+    "tmdb_type": "tv",
+    "discovered": true,
+    "seasons": [
+      {
+        "n": 1,
+        "name": "Season 1",
+        "eps": 1,
+        "air": "2014-09-26"
+      }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/pwOWSUim9k9B49VpiQpcuTfvWOH.jpg",
+    "backdrop": null,
+    "overview": "are u super cereal",
+    "imdb": null,
+    "rating": null,
+    "runtime": null,
+    "genres": [],
+    "cast": [
+      "Matt Vogel",
+      "David Rudman",
+      "Ryan Dillon",
+      "Frank Welker"
     ],
     "trailer": null,
     "watch": null,
@@ -7765,7 +7799,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/69GY219MYBurtf8joA2okEa3x8I.jpg",
     "overview": "A documentary special that explores the power of identity behind the iconic superheroes we know and love today. These legendary Marvel creations and stories have not only reflected the world outside our window – they have become a reflection of our own identities and who we truly are.",
     "imdb": "https://www.imdb.com/title/tt13885628/",
-    "rating": 7,
+    "rating": 7.1,
     "runtime": 64,
     "genres": [
       "Documentary"
@@ -7895,7 +7929,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/4vWtpIyqdakMEwqEpNhjW2TLjJR.jpg",
     "overview": "The Avengers are forced to “party” with Ultron when he seeks to disassemble the team by taking control of Iron Man’s armor and enact a nefarious scheme to take over the world.",
     "imdb": "https://www.imdb.com/title/tt5371572/",
-    "rating": 6.5,
+    "rating": 6.6,
     "runtime": 22,
     "genres": [
       "Family",
@@ -8039,7 +8073,6 @@ window.MCU_DATA = [
     ],
     "cast": [
       "Anthony Mackie",
-      "Chris Evans",
       "Anthony Russo",
       "Joe Russo"
     ],
@@ -8070,10 +8103,10 @@ window.MCU_DATA = [
       "Documentary"
     ],
     "cast": [
-      "Chris Evans",
       "Kevin Feige",
       "Sam Hargrave",
-      "Thomas Robinson Harper"
+      "Thomas Robinson Harper",
+      "Samuel L. Jackson"
     ],
     "trailer": null,
     "watch": null,
@@ -8184,6 +8217,42 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "marvel-battleworld-treachery-at-twilight-2021",
+    "title": "Marvel Battleworld: Treachery at Twilight",
+    "year": 2021,
+    "release": "2021-06-11",
+    "type": "series",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 136455,
+    "tmdb_type": "tv",
+    "discovered": true,
+    "seasons": [
+      {
+        "n": 1,
+        "name": "Miniseries",
+        "eps": 6,
+        "air": "2021-06-11"
+      }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/oF3YhPPeqWmkO6J1CcRioIcwrPD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/91ne7WmEmlf0aDoem2mKRoODxR8.jpg",
+    "overview": "Loki schemes with Thanos to win back control of Thanos' Battleworld, but what the Mad Titan doesn't realize is that Loki is after a mythical weapon: The Twilight Sword. Follow your favorite Marvel heroes as they try to stop Loki.",
+    "imdb": "https://www.imdb.com/title/tt15167486/",
+    "rating": 3,
+    "runtime": null,
+    "genres": [
+      "Animation",
+      "Family",
+      "Kids"
+    ],
+    "cast": [],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "lego-marvel-avengers-climate-conundrum-2020",
     "title": "LEGO Marvel Avengers: Climate Conundrum",
     "year": 2020,
@@ -8252,14 +8321,10 @@ window.MCU_DATA = [
     "runtime": 4,
     "genres": [
       "Animation",
-      "Action & Adventure"
+      "Action & Adventure",
+      "Comedy"
     ],
-    "cast": [
-      "Rebecca Shoichet",
-      "Ian Hanlin",
-      "Giles Panton",
-      "Jesse Inocalla"
-    ],
+    "cast": [],
     "trailer": "https://www.youtube.com/watch?v=jNy3QoHuY84",
     "watch": null,
     "newlyAvailable": false
@@ -8334,6 +8399,47 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "lego-marvel-super-heroes-guardians-of-the-galaxy-the-thanos-threat-2017",
+    "title": "LEGO Marvel Super Heroes - Guardians of the Galaxy: The Thanos Threat",
+    "year": 2017,
+    "release": "2017-11-24",
+    "type": "series",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 103212,
+    "tmdb_type": "tv",
+    "discovered": true,
+    "seasons": [
+      {
+        "n": 1,
+        "name": "Miniseries",
+        "eps": 5,
+        "air": "2017-11-24"
+      }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/vpcpgHpYfiaitDWmS3Dk7rf2dJw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4MLwLuyK5MfQz6QPrbQ6zX24oHo.jpg",
+    "overview": "When Thanos, Ronan, Nebula and the Ravagers seek to possess the Build Stone, the fate of the universe depends on the Guardians of the Galaxy to protect it.",
+    "imdb": "https://www.imdb.com/title/tt7387224/",
+    "rating": 5,
+    "runtime": 22,
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Family"
+    ],
+    "cast": [
+      "Will Friedle",
+      "Vanessa Marshall",
+      "Isaac C. Singleton, Jr.",
+      "David Sobolov"
+    ],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "the-fury-files-2017",
     "title": "The Fury Files",
     "year": 2017,
@@ -8373,40 +8479,6 @@ window.MCU_DATA = [
     "cast": [
       "Chi McBride"
     ],
-    "trailer": null,
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
-    "id": "avengers-secret-wars-shorts-2017",
-    "title": "Avengers: Secret Wars (Shorts)",
-    "year": 2017,
-    "release": "2017-06-02",
-    "type": "series",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 336541,
-    "tmdb_type": "tv",
-    "discovered": true,
-    "seasons": [
-      {
-        "n": 1,
-        "name": "Season 1",
-        "eps": 6,
-        "air": "2017-06-02"
-      }
-    ],
-    "poster": "https://image.tmdb.org/t/p/w185/hHvFRiibqU5NCler8Q0XH302oF7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/htPSfA7hr9SDAeBzjVVkJBOmcYz.jpg",
-    "overview": "Tony Stark is trapped in another dimension. The Avengers muster all of their knowledge and strength to find a way to bring him back, but before they can, they are attacked by a new cabal of villains who scatter our heroes across space and time. With the help of a new team of heroes, the Avengers must reunite in time to not only save earth, but all of reality.",
-    "imdb": "https://www.imdb.com/title/tt29511598/",
-    "rating": null,
-    "runtime": null,
-    "genres": [
-      "Animation"
-    ],
-    "cast": [],
     "trailer": null,
     "watch": null,
     "newlyAvailable": false
@@ -8663,40 +8735,6 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
-    "id": "procura-se-vigilante-2026",
-    "title": "Procura-se Vigilante",
-    "year": 2026,
-    "release": "2026-10-28",
-    "type": "movie",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 1815132,
-    "tmdb_type": "movie",
-    "discovered": true,
-    "seasons": null,
-    "poster": "https://image.tmdb.org/t/p/w185/sUOhT7gTfUTP3jxVYZ4g9LmdazL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/iZLjr2d9beSwpYFG0pXIVBbcify.jpg",
-    "overview": null,
-    "imdb": null,
-    "rating": null,
-    "runtime": null,
-    "genres": [
-      "Mystery",
-      "Thriller",
-      "Crime"
-    ],
-    "cast": [
-      "José Rocha",
-      "Gabi Mendes",
-      "Isabela Couto",
-      "Mori Meirelles"
-    ],
-    "trailer": null,
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
     "id": "spider-man-all-roads-lead-to-no-way-home-2022",
     "title": "Spider-Man: All Roads Lead to No Way Home",
     "year": 2022,
@@ -8748,8 +8786,9 @@ window.MCU_DATA = [
     "rating": null,
     "runtime": null,
     "genres": [
-      "Fantasy",
-      "Adventure"
+      "Action",
+      "Adventure",
+      "Fantasy"
     ],
     "cast": [
       "Simu Liu"
@@ -8805,47 +8844,13 @@ window.MCU_DATA = [
     "rating": null,
     "runtime": null,
     "genres": [
+      "Action",
+      "Comedy",
       "Science Fiction"
     ],
     "cast": [
       "Ryan Reynolds"
     ],
-    "trailer": null,
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
-    "id": "jeff-his-super-hero-friends-2026",
-    "title": "Jeff & His Super Hero Friends",
-    "year": 2026,
-    "release": "2026-07-17",
-    "type": "series",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 336977,
-    "tmdb_type": "tv",
-    "discovered": true,
-    "seasons": [
-      {
-        "n": 1,
-        "name": "Season 1",
-        "eps": 6,
-        "air": "2026-07-17"
-      }
-    ],
-    "poster": "https://image.tmdb.org/t/p/w185/jUXnMzuISJnGvAo8apl5GkTnOmN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/hEbfpOUOYby6ETtC8ubaB6ktXFy.jpg",
-    "overview": null,
-    "imdb": "https://www.imdb.com/title/tt45381042/",
-    "rating": 10,
-    "runtime": null,
-    "genres": [
-      "Animation",
-      "Action & Adventure",
-      "Kids"
-    ],
-    "cast": [],
     "trailer": null,
     "watch": null,
     "newlyAvailable": false
@@ -8874,47 +8879,13 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gtrVTpxqhNO0mDjs6EpiqurfdZD.jpg",
     "overview": "From Carol Danvers and Wanda Maximoff to the women of Wakanda and The Guardians of the Galaxy, this series unpacks the journeys of these characters from their birth in Marvel Comics to the MCU and beyond. Archival footage, imaginative animation and candid interviews work in tandem to profile how these characters and the women behind their success have impacted fans around the world!",
     "imdb": "https://www.imdb.com/title/tt26901868/",
-    "rating": 6.8,
+    "rating": 6.7,
     "runtime": null,
     "genres": [
       "Documentary"
     ],
     "cast": [],
     "trailer": "https://www.youtube.com/watch?v=SBPdq6be_Ss",
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
-    "id": "marvel-s-spider-man-origin-short-2017",
-    "title": "Marvel's Spider-Man' Origin Short",
-    "year": 2017,
-    "release": "2017-06-01",
-    "type": "series",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 314498,
-    "tmdb_type": "tv",
-    "discovered": true,
-    "seasons": [
-      {
-        "n": 1,
-        "name": "Season 1",
-        "eps": 6,
-        "air": "2017-06-01"
-      }
-    ],
-    "poster": "https://image.tmdb.org/t/p/w185/dXT3vjlNOSp2UtV5BXKKMGidr1G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/8LNHHaPh4QTrM8YkGbFWsFDLw8v.jpg",
-    "overview": null,
-    "imdb": "https://www.imdb.com/title/tt7082912/",
-    "rating": null,
-    "runtime": null,
-    "genres": [
-      "Animation"
-    ],
-    "cast": [],
-    "trailer": null,
     "watch": null,
     "newlyAvailable": false
   },

@@ -1399,7 +1399,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "moon-knight",
@@ -1788,7 +1788,7 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 640146,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/14SLpyaZRyld83ERrxbjvD73D6Q.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
     "overview": "Super-Hero partners Scott Lang and Hope van Dyne, along with with Hope's parents Janet van Dyne and Hank Pym, and Scott's daughter Cassie Lang, find themselves exploring the Quantum Realm, interacting with strange new creatures and embarking on an adventure that will push them beyond the limits of what they thought possible.",
     "imdb": "https://www.imdb.com/title/tt10954600/",
@@ -2768,7 +2768,7 @@ window.MCU_DATA = [
         "air": "2026-10-13"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "imdb": "https://www.imdb.com/title/tt23112594/",
@@ -2807,7 +2807,7 @@ window.MCU_DATA = [
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null,
-    "runtime": 151,
+    "runtime": 152,
     "genres": [
       "Science Fiction",
       "Action",
@@ -3771,9 +3771,9 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 911916,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg",
-    "overview": "Hunted by Miguel O'Hara's Spider Society and betrayed by his friends, Miles finds himself in the darkest corners of the Spider-Verse in search of a way home. Knowing that his family has been not only fractured but endangered by his calling, it's a race against the clock for Miles to travel across the wildest reaches of time and space to fight for and reunite everything he holds most dear.",
+    "poster": "https://image.tmdb.org/t/p/w185/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+    "overview": "Hunted by Miguel O’Hara’s Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father’s life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "imdb": "https://www.imdb.com/title/tt16360004/",
     "rating": null,
     "runtime": null,
@@ -3788,7 +3788,7 @@ window.MCU_DATA = [
       "Oscar Isaac",
       "Jason Schwartzman"
     ],
-    "trailer": null,
+    "trailer": "https://www.youtube.com/watch?v=jvnKh_znwuE",
     "watch": null,
     "newlyAvailable": false
   },
@@ -3825,14 +3825,15 @@ window.MCU_DATA = [
       "link": "https://www.themoviedb.org/movie/335983-venom/watch?locale=EG",
       "flatrate": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "rent": [],
       "buy": [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "venom-2",
@@ -3866,7 +3867,9 @@ window.MCU_DATA = [
     "trailer": "https://www.youtube.com/watch?v=GVwq2HlKYpE",
     "watch": {
       "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=EG",
-      "flatrate": [],
+      "flatrate": [
+        "TOD"
+      ],
       "rent": [
         "Apple TV Store"
       ],
@@ -4710,7 +4713,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/3KQe8Vzma7ZAYE25mJjgIG4Gj5e.jpg",
     "overview": "A scientific experiment unknowingly brings extraterrestrial life forms to the Earth through a laser beam. First is the cigar-smoking drake, Howard, from the duck's planet. A few kids try to keep him from the greedy scientists and help him back to his planet, but then a much less friendly being arrives through the beam...",
     "imdb": "https://www.imdb.com/title/tt0091225/",
-    "rating": 5.4,
+    "rating": 5.5,
     "runtime": 110,
     "genres": [
       "Comedy",
@@ -5291,31 +5294,6 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
-    "id": "spider-man-brand-new-brand-new-day-2026",
-    "title": "Spider-Man: \"Brand New\" Brand New Day",
-    "year": 2026,
-    "release": "2026-12-03",
-    "type": "movie",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 1856900,
-    "tmdb_type": "movie",
-    "discovered": true,
-    "seasons": null,
-    "poster": "https://image.tmdb.org/t/p/w185/yhjJA54mm1NEwCFnjYzM3sYesyZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kCLDT86fsa4oicWyx7qd7ARuJXh.jpg",
-    "overview": "After being forgotten by the world, Peter Parker begins a new chapter of his life as Spider-Man, fighting crime on his own while struggling with loneliness and the fact that his former friends no longer remember him. As a mysterious new threat emerges, Peter faces a dangerous transformation that could change his life forever.",
-    "imdb": null,
-    "rating": null,
-    "runtime": 125,
-    "genres": [],
-    "cast": [],
-    "trailer": null,
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
     "id": "visionquest-official-podcast-2026",
     "title": "VisionQuest Official Podcast",
     "year": 2026,
@@ -5362,7 +5340,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg",
     "overview": "Spidey and the Avengers' Halloween plans are turned upside down by the mysterious Hallows' Eve, who plays magical tricks on trick or treaters and plans to ruin Halloween forever.",
     "imdb": "https://www.imdb.com/title/tt37850679/",
-    "rating": 6.6,
+    "rating": 6.4,
     "runtime": 26,
     "genres": [
       "Animation",
@@ -5658,7 +5636,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/h1YkKxMB1DyOgmIxTGBEQwvTogx.jpg",
     "overview": "Through in-depth interviews with cast and crew, and exclusive behind-the-scenes footage, Assembled uncovers how Marvel Studios’ “Secret Invasion” was born. Witness what it took to conjure the world of the show, and spend time with Samuel L. Jackson as he dons the patch once again to engage in the most baffling battle of Nick Fury’s career.",
     "imdb": "https://www.imdb.com/title/tt28663209/",
-    "rating": 5.2,
+    "rating": 5.3,
     "runtime": 48,
     "genres": [
       "Documentary"
@@ -6013,7 +5991,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/2YKuCnkqOPvHV1mrxwU3RzX0QY0.jpg",
     "overview": "Join visionary director Sam Raimi and the cast of the film as they recount their experiences bringing Marvel’s darkest story to life.  From world-building to universe-building, hear first hand accounts from the cast and crew on what it took to design, create and make each universe unique and believable.",
     "imdb": "https://www.imdb.com/title/tt21098288/",
-    "rating": 7.1,
+    "rating": 7,
     "runtime": 59,
     "genres": [
       "Documentary"
@@ -6141,7 +6119,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/cOyxcD7YUZPriEhyCEbkJlY9kQg.jpg",
     "overview": "Join the likes of Jeremy Renner, Hailee Steinfeld, Florence Pugh, and Vincent D’Onofrio as they reveal how Marvel Studios’ “Hawkeye” was conceived and created. Witness firsthand what it took to pull off the show’s pulse-pounding action set pieces, and discover how iconic characters from the pages of Marvel Comics such as Kate Bishop were adapted and brought to life for the six-episode series.",
     "imdb": "https://www.imdb.com/title/tt14235904/",
-    "rating": 7.2,
+    "rating": 7.1,
     "runtime": 60,
     "genres": [
       "Documentary"
@@ -6369,7 +6347,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/hGg4e8ZuLOYT46ERS5LY2Qnb4q5.jpg",
     "overview": "A full-length documentary that follows the history of Captain America from 1941 to present, and explores how \"Cap\" has been a reflection of the changing times and the world he has existed in throughout the years. Fans will hear from various Marvel luminaries including Stan Lee, Joe Quesada, Clark Gregg, Ming-Na Wen, Chloe Bennet, Jeph Loeb, Louis D'Esposito, Chris Evans and Hayley Attwell, as well as family members of Cap's creators.",
     "imdb": "https://www.imdb.com/title/tt5281414/",
-    "rating": 6.7,
+    "rating": 6.6,
     "runtime": 42,
     "genres": [
       "Documentary"
@@ -6757,6 +6735,40 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "ultimate-avengers-2-2006",
+    "title": "Ultimate Avengers 2",
+    "year": 2006,
+    "release": "2006-08-08",
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 14611,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": "https://image.tmdb.org/t/p/w185/sMFyYZR9krqcQC99G6jnb10Zv4P.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hoJpIYgFPc75NhaSWPNUeMFPMy1.jpg",
+    "overview": "Mysterious Wakanda lies in the darkest heart of Africa, unknown to most of the world. An isolated land hidden behind closed borders, fiercely protected by its young king: Black Panther. But when brutal alien invaders attack, the threat leaves Black Panther with no option but to go against the sacred decrees of his people and ask for help from outsiders.",
+    "imdb": "https://www.imdb.com/title/tt0803093/",
+    "rating": 6.8,
+    "runtime": 73,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Action"
+    ],
+    "cast": [
+      "Justin Gross",
+      "Jeffrey D. Sams",
+      "Grey DeLisle",
+      "Nolan North"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=gl4jsZcYt9k",
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "countdown-to-avengers-doomsday-official-podcast-2026",
     "title": "Countdown to Avengers: Doomsday Official Podcast",
     "year": 2026,
@@ -6780,7 +6792,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
     "overview": "Iman Vellani and Frank Alvarez host a rewatch of films from Marvel Studios' The Infinity Saga, working their way to Avengers: Doomsday. Together, they revisit each film with a recap and a conversation about which themes and characters may continue to have future implications.",
     "imdb": null,
-    "rating": null,
+    "rating": 2,
     "runtime": null,
     "genres": [
       "Talk"
@@ -7027,7 +7039,7 @@ window.MCU_DATA = [
       {
         "n": 5,
         "name": "Rescue-Webs",
-        "eps": 20,
+        "eps": 22,
         "air": "2026-07-13"
       }
     ],
@@ -7174,43 +7186,6 @@ window.MCU_DATA = [
     "cast": [
       "Leslie Bibb",
       "Al Madrigal"
-    ],
-    "trailer": null,
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
-    "id": "are-u-super-cereal-2014",
-    "title": "are u super cereal",
-    "year": 2014,
-    "release": "2014-09-26",
-    "type": "series",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 343137,
-    "tmdb_type": "tv",
-    "discovered": true,
-    "seasons": [
-      {
-        "n": 1,
-        "name": "Season 1",
-        "eps": 1,
-        "air": "2014-09-26"
-      }
-    ],
-    "poster": "https://image.tmdb.org/t/p/w185/pwOWSUim9k9B49VpiQpcuTfvWOH.jpg",
-    "backdrop": null,
-    "overview": "are u super cereal",
-    "imdb": null,
-    "rating": null,
-    "runtime": null,
-    "genres": [],
-    "cast": [
-      "Matt Vogel",
-      "David Rudman",
-      "Ryan Dillon",
-      "Frank Welker"
     ],
     "trailer": null,
     "watch": null,
@@ -7498,7 +7473,7 @@ window.MCU_DATA = [
     "poster": "https://image.tmdb.org/t/p/w185/zAfQdTslcc6eAK98wYR2w9Ziukx.jpg",
     "backdrop": null,
     "overview": "The series introduces kid versions of Earth's Mightiest Heroes: Iron Man, Captain America, Hulk, Black Panther, Black Widow and Thor. Together, the young Avengers strive to be their best selves while facing off against classic Super Baddies.",
-    "imdb": null,
+    "imdb": "https://www.imdb.com/title/tt37848966/",
     "rating": null,
     "runtime": null,
     "genres": [
@@ -7897,7 +7872,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/sUELHitVw5U0tOJg0x34wY7eTuh.jpg",
     "overview": "Deadpool sees an opportunity to save the day, but it doesn't go entirely as planned.",
     "imdb": "https://www.imdb.com/title/tt6612630/",
-    "rating": 7.2,
+    "rating": 7.1,
     "runtime": 3,
     "genres": [
       "Action",

@@ -293,7 +293,9 @@ window.MCU_DATA = [
     "trailer": "https://www.youtube.com/watch?v=hIR8Ar-Z4hw",
     "watch": {
       "link": "https://www.themoviedb.org/movie/24428-the-avengers/watch?locale=EG",
-      "flatrate": [],
+      "flatrate": [
+        "STARZPLAY"
+      ],
       "rent": [
         "Apple TV Store"
       ],
@@ -575,7 +577,7 @@ window.MCU_DATA = [
     "tmdb_id": 271110,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
     "overview": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies.",
     "imdb": "https://www.imdb.com/title/tt3498820/",
     "rating": 7.5,
@@ -724,7 +726,8 @@ window.MCU_DATA = [
       "link": "https://www.themoviedb.org/movie/315635-spider-man-homecoming/watch?locale=EG",
       "flatrate": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "rent": [
         "Apple TV Store"
@@ -733,7 +736,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "thor-ragnarok",
@@ -1028,7 +1031,8 @@ window.MCU_DATA = [
       "link": "https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=EG",
       "flatrate": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "rent": [
         "Apple TV Store"
@@ -1037,7 +1041,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "wandavision",
@@ -1254,7 +1258,7 @@ window.MCU_DATA = [
     "tmdb_id": 566525,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
     "overview": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
     "imdb": "https://www.imdb.com/title/tt9376612/",
     "rating": 7.5,
@@ -1420,7 +1424,7 @@ window.MCU_DATA = [
     ],
     "tmdb_id": 92749,
     "tmdb_type": "tv",
-    "poster": "https://image.tmdb.org/t/p/w185/9K3lbMf8TKvL9xGEbzi7TggWCNQ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/x6FsYvt33846IQnDSFxla9j0RX8.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1uegR4uAxRxiMyX4nQnpzbXhrTw.jpg",
     "overview": "When Steven Grant, a mild-mannered gift-shop employee, becomes plagued with blackouts and memories of another life, he discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector. As Steven/Marc’s enemies converge upon them, they must navigate their complex identities while thrust into a deadly mystery among the powerful gods of Egypt.",
     "imdb": "https://www.imdb.com/title/tt10234724/",
@@ -1499,7 +1503,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/mfcLUWASJghU8MTNK38eYktfE83.jpg",
     "overview": "A great student, avid gamer, and voracious fan-fic scribe, Kamala Khan has a special affinity for superheroes, particularly Captain Marvel. However, she struggles to fit in at home and at school — that is, until she gets superpowers like the heroes she’s always looked up to. Life is easier with superpowers, right?",
     "imdb": "https://www.imdb.com/title/tt10857164/",
-    "rating": 6.3,
+    "rating": 6.2,
     "runtime": null,
     "genres": [
       "Sci-Fi & Fantasy",
@@ -1746,7 +1750,7 @@ window.MCU_DATA = [
     "id": "gotg-holiday-special",
     "title": "The Guardians of the Galaxy Holiday Special",
     "year": 2022,
-    "release": "2022-11-24",
+    "release": "2022-11-18",
     "type": "special",
     "saga": "Multiverse Saga",
     "phase": "Phase 4",
@@ -2279,8 +2283,8 @@ window.MCU_DATA = [
       {
         "n": 2,
         "name": "Season 2",
-        "eps": 1,
-        "air": "2027-01-13"
+        "eps": 10,
+        "air": "2027-01-11"
       }
     ],
     "tmdb_id": 138503,
@@ -2610,7 +2614,7 @@ window.MCU_DATA = [
     ],
     "tmdb_id": 198178,
     "tmdb_type": "tv",
-    "poster": "https://image.tmdb.org/t/p/w185/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/ldz9THIHaV4orMsUrPT1nlQF51T.jpg",
     "overview": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles.",
     "imdb": "https://www.imdb.com/title/tt21066182/",
@@ -2685,7 +2689,7 @@ window.MCU_DATA = [
     "tmdb_id": 969681,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
     "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "imdb": "https://www.imdb.com/title/tt22084616/",
     "rating": 8.4,
@@ -2769,10 +2773,10 @@ window.MCU_DATA = [
       }
     ],
     "poster": "https://image.tmdb.org/t/p/w185/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "imdb": "https://www.imdb.com/title/tt23112594/",
-    "rating": 8.2,
+    "rating": 8.1,
     "runtime": null,
     "genres": [
       "Sci-Fi & Fantasy",
@@ -2792,7 +2796,7 @@ window.MCU_DATA = [
     "id": "avengers-doomsday",
     "title": "Avengers: Doomsday",
     "year": 2026,
-    "release": "2026-12-16",
+    "release": "2026-12-15",
     "type": "movie",
     "saga": "Multiverse Saga",
     "phase": "Phase 6",
@@ -2803,10 +2807,10 @@ window.MCU_DATA = [
     "tmdb_id": 1003596,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": null,
+    "rating": 7.7,
     "runtime": 152,
     "genres": [
       "Science Fiction",
@@ -3201,7 +3205,7 @@ window.MCU_DATA = [
     "tmdb_type": "tv",
     "release": "2017-03-17",
     "poster": "https://image.tmdb.org/t/p/w185/4l6KD9HhtD6nCDEfg10Lp6C6zah.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/cuckn6IFp9OKu9H8AgD0iEANxhc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/s7yeIYeMhqaUy7zp4VgYPoEWZsU.jpg",
     "overview": "Danny Rand resurfaces 15 years after being presumed dead. Now, with the power of the Iron Fist, he seeks to reclaim his past and fulfill his destiny.",
     "imdb": "https://www.imdb.com/title/tt3322310/",
     "rating": 6.5,
@@ -3484,7 +3488,8 @@ window.MCU_DATA = [
       "link": "https://www.themoviedb.org/movie/557-spider-man/watch?locale=EG",
       "flatrate": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "rent": [
         "Apple TV Store"
@@ -3493,7 +3498,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "spider-man-2-2004",
@@ -3529,7 +3534,8 @@ window.MCU_DATA = [
       "link": "https://www.themoviedb.org/movie/558-spider-man-2/watch?locale=EG",
       "flatrate": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "rent": [
         "Apple TV Store"
@@ -3538,7 +3544,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "spider-man-3-2007",
@@ -3621,7 +3627,8 @@ window.MCU_DATA = [
       "link": "https://www.themoviedb.org/movie/1930-the-amazing-spider-man/watch?locale=EG",
       "flatrate": [
         "STARZPLAY",
-        "Shahid VIP"
+        "Shahid VIP",
+        "TOD"
       ],
       "rent": [
         "Apple TV Store"
@@ -3630,7 +3637,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "amazing-spider-man-2",
@@ -3771,9 +3778,9 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 911916,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
-    "overview": "Hunted by Miguel O’Hara’s Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father’s life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+    "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "imdb": "https://www.imdb.com/title/tt16360004/",
     "rating": null,
     "runtime": null,
@@ -3784,11 +3791,11 @@ window.MCU_DATA = [
     ],
     "cast": [
       "Shameik Moore",
-      "Hailee Steinfeld",
-      "Oscar Isaac",
-      "Jason Schwartzman"
+      "Jharrel Jerome",
+      "Brian Tyree Henry",
+      "Oscar Isaac"
     ],
-    "trailer": "https://www.youtube.com/watch?v=jvnKh_znwuE",
+    "trailer": "https://www.youtube.com/watch?v=pDFKv81BxFU",
     "watch": null,
     "newlyAvailable": false
   },
@@ -3833,7 +3840,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "venom-2",
@@ -4113,7 +4120,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/s8ftvFvafWWEhApISamHx32bx6h.jpg",
     "overview": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
     "imdb": "https://www.imdb.com/title/tt0290334/",
-    "rating": 7,
+    "rating": 7.1,
     "runtime": 133,
     "genres": [
       "Adventure",
@@ -4713,7 +4720,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/3KQe8Vzma7ZAYE25mJjgIG4Gj5e.jpg",
     "overview": "A scientific experiment unknowingly brings extraterrestrial life forms to the Earth through a laser beam. First is the cigar-smoking drake, Howard, from the duck's planet. A few kids try to keep him from the greedy scientists and help him back to his planet, but then a much less friendly being arrives through the beam...",
     "imdb": "https://www.imdb.com/title/tt0091225/",
-    "rating": 5.5,
+    "rating": 5.4,
     "runtime": 110,
     "genres": [
       "Comedy",
@@ -5048,7 +5055,7 @@ window.MCU_DATA = [
     "tmdb_id": 9947,
     "tmdb_type": "movie",
     "release": "2005-01-13",
-    "poster": "https://image.tmdb.org/t/p/w185/Z4dAOxjAHTUZO6DJ2WVAsxzwe3.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/delKBZg2QeVH2FMdU7YOuZSIG4Q.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kRpokiyfzyQHkQ0meMmvqPzQXnj.jpg",
     "overview": "Elektra the warrior survives a near-death experience, becomes an assassin-for-hire, and tries to protect her two latest targets, a single father and his young daughter, from a group of supernatural assassins.",
     "imdb": "https://www.imdb.com/title/tt0357277/",
@@ -5876,6 +5883,40 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "spider-man-no-way-home-the-more-fun-stuff-version-2022",
+    "title": "Spider-Man: No Way Home – The More Fun Stuff Version",
+    "year": 2022,
+    "release": "2022-08-31",
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 1874871,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": "https://image.tmdb.org/t/p/w185/hshjEvtRSZ9GZUGkDPVm4fjGCcz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pgFknr006TToSFDbbIP0sXQghZm.jpg",
+    "overview": null,
+    "imdb": null,
+    "rating": 10,
+    "runtime": null,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Fantasy"
+    ],
+    "cast": [
+      "Tom Holland",
+      "Tobey Maguire",
+      "Andrew Garfield",
+      "Benedict Cumberbatch"
+    ],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "the-little-guy-2022",
     "title": "The Little Guy",
     "year": 2022,
@@ -6249,7 +6290,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wL56346BF1eMElIGtqWLiILcfbU.jpg",
     "overview": "Fresh off being unseated as the ruler of Sakaar, the Grandmaster makes his way to Earth to start a new life. It's been over a year since Thor left Australia and Darryl has been struggling to pay his rent. Now Darryl needs a new roommate to help make the monthly payments. Unfortunately for Darryl, the Grandmaster was the only one who answered Darryl's \"Roommate Needed\" ad and with no viable options, the Grandmaster moves in.",
     "imdb": "https://www.imdb.com/title/tt8023090/",
-    "rating": 6.2,
+    "rating": 6.1,
     "runtime": 6,
     "genres": [
       "Comedy",
@@ -6735,40 +6776,6 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
-    "id": "ultimate-avengers-2-2006",
-    "title": "Ultimate Avengers 2",
-    "year": 2006,
-    "release": "2006-08-08",
-    "type": "movie",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 14611,
-    "tmdb_type": "movie",
-    "discovered": true,
-    "seasons": null,
-    "poster": "https://image.tmdb.org/t/p/w185/sMFyYZR9krqcQC99G6jnb10Zv4P.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/hoJpIYgFPc75NhaSWPNUeMFPMy1.jpg",
-    "overview": "Mysterious Wakanda lies in the darkest heart of Africa, unknown to most of the world. An isolated land hidden behind closed borders, fiercely protected by its young king: Black Panther. But when brutal alien invaders attack, the threat leaves Black Panther with no option but to go against the sacred decrees of his people and ask for help from outsiders.",
-    "imdb": "https://www.imdb.com/title/tt0803093/",
-    "rating": 6.8,
-    "runtime": 73,
-    "genres": [
-      "Adventure",
-      "Animation",
-      "Action"
-    ],
-    "cast": [
-      "Justin Gross",
-      "Jeffrey D. Sams",
-      "Grey DeLisle",
-      "Nolan North"
-    ],
-    "trailer": "https://www.youtube.com/watch?v=gl4jsZcYt9k",
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
     "id": "countdown-to-avengers-doomsday-official-podcast-2026",
     "title": "Countdown to Avengers: Doomsday Official Podcast",
     "year": 2026,
@@ -7176,7 +7183,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v4SPk4N5JXxy6EMyJazdCRKf1AE.jpg",
     "overview": "WHIH Newsfront is a television program presented by Christine Everhart in the WHIH World News network, informing about major events from political, scientific, and entertainment news, in the Marvel Cinematic Universe.",
     "imdb": "https://www.imdb.com/title/tt5296048/",
-    "rating": 6,
+    "rating": 5.9,
     "runtime": null,
     "genres": [
       "Sci-Fi & Fantasy",
@@ -7774,7 +7781,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/69GY219MYBurtf8joA2okEa3x8I.jpg",
     "overview": "A documentary special that explores the power of identity behind the iconic superheroes we know and love today. These legendary Marvel creations and stories have not only reflected the world outside our window – they have become a reflection of our own identities and who we truly are.",
     "imdb": "https://www.imdb.com/title/tt13885628/",
-    "rating": 7.1,
+    "rating": 7,
     "runtime": 64,
     "genres": [
       "Documentary"
@@ -8576,7 +8583,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/geoJ7FkV4NXAhZ7pYNCOWGYEBLV.jpg",
     "overview": "As Iron Man, teenage child prodigy Tony Stark uses his technological inventions to fight various similarly technologically advanced threats. His friends, James \"Rhodey\" Rhodes and Pepper Potts, help him on his courageous and dangerous adventures.",
     "imdb": "https://www.imdb.com/title/tt0837143/",
-    "rating": 7.3,
+    "rating": 7.4,
     "runtime": 22,
     "genres": [
       "Animation",

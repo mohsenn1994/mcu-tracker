@@ -360,7 +360,7 @@ window.MCU_DATA = [
     "tmdb_id": 76338,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5QEOy0QEpad9QsXeMxuGHPXMale.jpg",
     "overview": "Thor fights to restore order across the cosmos… but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
     "imdb": "https://www.imdb.com/title/tt1981115/",
     "rating": 6.5,
@@ -510,7 +510,9 @@ window.MCU_DATA = [
     "trailer": "https://www.youtube.com/watch?v=JAUoeqvedMo",
     "watch": {
       "link": "https://www.themoviedb.org/movie/99861-avengers-age-of-ultron/watch?locale=EG",
-      "flatrate": [],
+      "flatrate": [
+        "STARZPLAY"
+      ],
       "rent": [
         "Apple TV Store"
       ],
@@ -620,7 +622,7 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 284052,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
     "overview": "After his career is destroyed, a brilliant but arrogant surgeon gets a new lease on life when a sorcerer takes him under her wing and trains him to defend the world against evil.",
     "imdb": "https://www.imdb.com/title/tt1211837/",
@@ -736,7 +738,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "thor-ragnarok",
@@ -795,7 +797,7 @@ window.MCU_DATA = [
     "tmdb_id": 284054,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
     "overview": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
     "imdb": "https://www.imdb.com/title/tt1825683/",
     "rating": 7.4,
@@ -880,7 +882,7 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 363088,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iYdgEUE2W2aJkgqfSjf1x3gFfuV.jpg",
     "overview": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
     "imdb": "https://www.imdb.com/title/tt5095030/",
@@ -1010,7 +1012,7 @@ window.MCU_DATA = [
     "tmdb_id": 429617,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
     "overview": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest - Peter will have to agree to help Nick Fury uncover the mystery of creatures that cause natural disasters and destruction throughout the continent.",
     "imdb": "https://www.imdb.com/title/tt6320628/",
     "rating": 7.4,
@@ -1041,7 +1043,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "wandavision",
@@ -1146,7 +1148,7 @@ window.MCU_DATA = [
         "air": "2021-06-09"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
     "overview": "After stealing the Tesseract during the events of “Avengers: Endgame,” an alternate version of Loki is brought to the mysterious Time Variance Authority, a bureaucratic organization that exists outside of time and space and monitors the timeline. They give Loki a choice: face being erased from existence due to being a “time variant” or help fix the timeline and stop a greater threat.",
     "imdb": "https://www.imdb.com/title/tt9140554/",
@@ -1227,7 +1229,7 @@ window.MCU_DATA = [
         "air": "2021-08-11"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
     "overview": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments.",
     "imdb": "https://www.imdb.com/title/tt10168312/",
@@ -1459,7 +1461,7 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 453395,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
     "overview": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
     "imdb": "https://www.imdb.com/title/tt9419884/",
@@ -1926,7 +1928,7 @@ window.MCU_DATA = [
         "air": "2023-10-05"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
     "overview": "After stealing the Tesseract during the events of “Avengers: Endgame,” an alternate version of Loki is brought to the mysterious Time Variance Authority, a bureaucratic organization that exists outside of time and space and monitors the timeline. They give Loki a choice: face being erased from existence due to being a “time variant” or help fix the timeline and stop a greater threat.",
     "imdb": "https://www.imdb.com/title/tt9140554/",
@@ -2009,7 +2011,7 @@ window.MCU_DATA = [
         "air": "2023-12-22"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
     "overview": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments.",
     "imdb": "https://www.imdb.com/title/tt10168312/",
@@ -2245,7 +2247,7 @@ window.MCU_DATA = [
         "air": "2024-12-22"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/k9W9SXHjQCUkn9FEsCstrEPkBuM.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jnzoh5qoxRLFRIQAxnl6D3RStPC.jpg",
     "overview": "Taking inspiration from the comic books of the same name, each episode of this animated anthology series questions, revisits and twists classic Marvel Cinematic moments.",
     "imdb": "https://www.imdb.com/title/tt10168312/",
@@ -2457,7 +2459,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/vno2LrEQr3lTOk3U1G1ihZsy64b.jpg",
     "overview": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\"",
     "imdb": "https://www.imdb.com/title/tt13623126/",
-    "rating": 5.3,
+    "rating": 5.2,
     "runtime": null,
     "genres": [
       "Sci-Fi & Fantasy",
@@ -2772,7 +2774,7 @@ window.MCU_DATA = [
         "air": "2026-10-13"
       }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "imdb": "https://www.imdb.com/title/tt23112594/",
@@ -2796,7 +2798,7 @@ window.MCU_DATA = [
     "id": "avengers-doomsday",
     "title": "Avengers: Doomsday",
     "year": 2026,
-    "release": "2026-12-15",
+    "release": "2026-12-16",
     "type": "movie",
     "saga": "Multiverse Saga",
     "phase": "Phase 6",
@@ -2810,7 +2812,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 7.7,
+    "rating": 6.7,
     "runtime": 152,
     "genres": [
       "Science Fiction",
@@ -2842,7 +2844,7 @@ window.MCU_DATA = [
     "tmdb_id": 1003598,
     "tmdb_type": "movie",
     "poster": "https://image.tmdb.org/t/p/w185/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/w9nI03Ptjp0rY3Zy0tGxT1bkNto.jpg",
     "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga.",
     "imdb": "https://www.imdb.com/title/tt21361444/",
     "rating": null,
@@ -3498,7 +3500,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "spider-man-2-2004",
@@ -3544,7 +3546,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "spider-man-3-2007",
@@ -3637,7 +3639,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": true
+    "newlyAvailable": false
   },
   {
     "id": "amazing-spider-man-2",
@@ -3778,7 +3780,7 @@ window.MCU_DATA = [
     "seasons": null,
     "tmdb_id": 911916,
     "tmdb_type": "movie",
-    "poster": "https://image.tmdb.org/t/p/w185/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w185/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
     "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "imdb": "https://www.imdb.com/title/tt16360004/",
@@ -3875,6 +3877,7 @@ window.MCU_DATA = [
     "watch": {
       "link": "https://www.themoviedb.org/movie/580489-venom-let-there-be-carnage/watch?locale=EG",
       "flatrate": [
+        "Shahid VIP",
         "TOD"
       ],
       "rent": [
@@ -3884,7 +3887,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "morbius",
@@ -3962,8 +3965,7 @@ window.MCU_DATA = [
     "watch": {
       "link": "https://www.themoviedb.org/movie/634492-madame-web/watch?locale=EG",
       "flatrate": [
-        "Netflix",
-        "Shahid VIP"
+        "Netflix"
       ],
       "rent": [
         "Apple TV Store"
@@ -4007,7 +4009,8 @@ window.MCU_DATA = [
     "watch": {
       "link": "https://www.themoviedb.org/movie/539972-kraven-the-hunter/watch?locale=EG",
       "flatrate": [
-        "STARZPLAY"
+        "STARZPLAY",
+        "Shahid VIP"
       ],
       "rent": [
         "Apple TV Store"
@@ -4016,7 +4019,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "venom-3",
@@ -4051,7 +4054,8 @@ window.MCU_DATA = [
     "watch": {
       "link": "https://www.themoviedb.org/movie/912649-venom-the-last-dance/watch?locale=EG",
       "flatrate": [
-        "STARZPLAY"
+        "STARZPLAY",
+        "Shahid VIP"
       ],
       "rent": [
         "Apple TV Store"
@@ -4060,7 +4064,7 @@ window.MCU_DATA = [
         "Apple TV Store"
       ]
     },
-    "newlyAvailable": false
+    "newlyAvailable": true
   },
   {
     "id": "x-men-2000",
@@ -5883,40 +5887,6 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
-    "id": "spider-man-no-way-home-the-more-fun-stuff-version-2022",
-    "title": "Spider-Man: No Way Home – The More Fun Stuff Version",
-    "year": 2022,
-    "release": "2022-08-31",
-    "type": "movie",
-    "universe": "MCU",
-    "saga": "Newly Discovered",
-    "phase": "",
-    "tmdb_id": 1874871,
-    "tmdb_type": "movie",
-    "discovered": true,
-    "seasons": null,
-    "poster": "https://image.tmdb.org/t/p/w185/hshjEvtRSZ9GZUGkDPVm4fjGCcz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/pgFknr006TToSFDbbIP0sXQghZm.jpg",
-    "overview": null,
-    "imdb": null,
-    "rating": 10,
-    "runtime": null,
-    "genres": [
-      "Adventure",
-      "Action",
-      "Fantasy"
-    ],
-    "cast": [
-      "Tom Holland",
-      "Tobey Maguire",
-      "Andrew Garfield",
-      "Benedict Cumberbatch"
-    ],
-    "trailer": null,
-    "watch": null,
-    "newlyAvailable": false
-  },
-  {
     "id": "the-little-guy-2022",
     "title": "The Little Guy",
     "year": 2022,
@@ -6308,6 +6278,40 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "spider-man-3-editor-s-cut-2017",
+    "title": "Spider-Man 3: Editor's Cut",
+    "year": 2017,
+    "release": "2017-06-13",
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 1883803,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": "https://image.tmdb.org/t/p/w185/nqO95i5fp91CqQeRzKqn72a2YBu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ob0uAFzNi99NuRaZdd4HFLFQ5Xb.jpg",
+    "overview": null,
+    "imdb": null,
+    "rating": null,
+    "runtime": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cast": [
+      "Tobey Maguire",
+      "Kirsten Dunst",
+      "James Franco",
+      "Rosemary Harris"
+    ],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "team-thor-part-2-2017",
     "title": "Team Thor: Part 2",
     "year": 2017,
@@ -6404,6 +6408,38 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "the-infinite-six-2015",
+    "title": "The Infinite Six",
+    "year": 2015,
+    "release": "2015-10-02",
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 1881930,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": null,
+    "backdrop": null,
+    "overview": "This documentary explains the six infinity stones that are at the heart of the Marvel Cinematic Universe. 'Avengers: Age of Ultron' executive producer Jeremy Latcham talks about how the stones were adapted from the comics to film.",
+    "imdb": "https://www.imdb.com/title/tt5180980/",
+    "rating": null,
+    "runtime": 7,
+    "genres": [
+      "Documentary"
+    ],
+    "cast": [
+      "Kevin Feige",
+      "James Gunn",
+      "Chris Hemsworth",
+      "Jeremy Latcham"
+    ],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "marvel-studios-assembling-a-universe-2014",
     "title": "Marvel Studios: Assembling a Universe",
     "year": 2014,
@@ -6424,8 +6460,7 @@ window.MCU_DATA = [
     "runtime": 43,
     "genres": [
       "Documentary",
-      "TV Movie",
-      "Fantasy"
+      "TV Movie"
     ],
     "cast": [
       "Robert Downey Jr.",
@@ -6799,7 +6834,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
     "overview": "Iman Vellani and Frank Alvarez host a rewatch of films from Marvel Studios' The Infinity Saga, working their way to Avengers: Doomsday. Together, they revisit each film with a recap and a conversation about which themes and characters may continue to have future implications.",
     "imdb": null,
-    "rating": 2,
+    "rating": 5.5,
     "runtime": null,
     "genres": [
       "Talk"
@@ -7334,7 +7369,7 @@ window.MCU_DATA = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/ypjekzMRMvdrx4PRA7v1DNyCmTR.jpg",
     "overview": "Teenagers Cyclops, Jean Grey, Rogue, Nightcrawler, Shadowcat, and Spike fight for a world that fears and hates them.",
     "imdb": "https://www.imdb.com/title/tt0247827/",
-    "rating": 8,
+    "rating": 7.9,
     "runtime": null,
     "genres": [
       "Kids",
@@ -7488,6 +7523,40 @@ window.MCU_DATA = [
       "Kids"
     ],
     "cast": [],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
+    "id": "spider-man-2-1-2007",
+    "title": "Spider-Man.2.1",
+    "year": 2007,
+    "release": "2007-04-17",
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 1883589,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": "https://image.tmdb.org/t/p/w185/pzTBd4Fz09tihJLbpMX6Q3fxB4E.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/60jKS8vVzjtGXLN6bIUgK9HaqjW.jpg",
+    "overview": null,
+    "imdb": null,
+    "rating": null,
+    "runtime": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cast": [
+      "Tobey Maguire",
+      "Kirsten Dunst",
+      "James Franco",
+      "Alfred Molina"
+    ],
     "trailer": null,
     "watch": null,
     "newlyAvailable": false
@@ -8749,6 +8818,36 @@ window.MCU_DATA = [
     "newlyAvailable": false
   },
   {
+    "id": "armor-wars",
+    "title": "Armor Wars",
+    "year": null,
+    "release": null,
+    "type": "movie",
+    "universe": "MCU",
+    "saga": "Newly Discovered",
+    "phase": "",
+    "tmdb_id": 1827939,
+    "tmdb_type": "movie",
+    "discovered": true,
+    "seasons": null,
+    "poster": "https://image.tmdb.org/t/p/w185/s10UKY14dbIr3klXezP4syZXLAI.jpg",
+    "backdrop": null,
+    "overview": "James Rhodes must confront one of Tony Stark's greatest fears when Stark's tech falls into the wrong hands.",
+    "imdb": "https://www.imdb.com/title/tt13623128/",
+    "rating": null,
+    "runtime": null,
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "cast": [
+      "Don Cheadle"
+    ],
+    "trailer": null,
+    "watch": null,
+    "newlyAvailable": false
+  },
+  {
     "id": "untitled-shang-chi-and-the-legend-of-the-ten-rings-sequel",
     "title": "Untitled Shang-Chi and the Legend of the Ten Rings Sequel",
     "year": null,
@@ -8822,7 +8921,7 @@ window.MCU_DATA = [
     "poster": null,
     "backdrop": null,
     "overview": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics characters. Plot TBA.",
-    "imdb": null,
+    "imdb": "https://www.imdb.com/title/tt53492081/",
     "rating": null,
     "runtime": null,
     "genres": [
